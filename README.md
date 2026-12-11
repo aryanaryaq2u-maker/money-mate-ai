@@ -1,1 +1,1 @@
-# money-mate-ai
+# money
